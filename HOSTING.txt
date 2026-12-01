@@ -1,0 +1,11 @@
+Market Demo hosting notes
+
+This folder contains a static demo page only. It uses Deriv's public market data WebSocket and keeps pretend balance/trade history in the visitor's browser. It does not contain the existing backend, passwords, payment settings, account data, or any code to place a Deriv order.
+
+Suggested host: Render Static Site.
+1. Put only the contents of this folder in a new private Git repository. Do not add C:\tradeview\ .env, users.json, node_modules, or the original project.
+2. In Render, create a new Static Site connected to that repository.
+3. Set the publish directory to the repository root. No build command is needed.
+4. Open the assigned URL and check that the status changes to “Live · Deriv public market data”.
+
+The page requires a browser and network that allow secure WebSocket connections to api.derivws.com. If the feed does not connect, inspect the browser console and host/network restrictions.
